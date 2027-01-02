@@ -120,6 +120,7 @@ public class TextEditorScreenPlugin implements FullscreenNuclrPlugin, NuclrEvent
 			Map.entry("kt", SyntaxConstants.SYNTAX_STYLE_KOTLIN), Map.entry("scala", SyntaxConstants.SYNTAX_STYLE_SCALA),
 			// Registered by Commander; an older one without it shows plain text.
 			Map.entry("gd", "text/gdscript"),
+			Map.entry("gdshader", "text/gdshader"), Map.entry("gdshaderinc", "text/gdshader"),
 			Map.entry("lua", SyntaxConstants.SYNTAX_STYLE_LUA), Map.entry("pl", SyntaxConstants.SYNTAX_STYLE_PERL),
 			Map.entry("dart", SyntaxConstants.SYNTAX_STYLE_DART),
 			Map.entry("csv", SyntaxConstants.SYNTAX_STYLE_CSV), Map.entry("log", SyntaxConstants.SYNTAX_STYLE_NONE),
